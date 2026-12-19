@@ -82,8 +82,8 @@ ClinicManagementSystemGUI/
 
 ### Run from the command line
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/abelrahmanmekawy/Clinic-Management-System-GUI.git
+cd Clinic-Management-System-GUI
 mvn clean javafx:run
 ```
 

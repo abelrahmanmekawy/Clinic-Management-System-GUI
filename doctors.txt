@@ -1,0 +1,5 @@
+D1,moh,moh,123,01010,psychiatrist,Behavioral science
+D2,eska,eska,123,01011,dentist,oral health
+D3,aley,aley,123,12121,doctor,doctorT
+D4,bisq,bisq,123,01010,dentist,oral health
+D5,asser,asser,123,01010,masalek,bawlya

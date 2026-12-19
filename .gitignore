@@ -1,0 +1,20 @@
+# Maven build output
+target/
+
+# Compiled classes
+*.class
+
+# NetBeans
+nbproject/private/
+nbactions.xml
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

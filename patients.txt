@@ -1,0 +1,7 @@
+P1,ahmed,ahmed,123,01212,20,male,D1
+P2,nour,nour,123,01210,21,female,D2
+P3,omar,omar,123,01211,22,male,D1
+P4,hussein farrag,hussein,123,01010,20,male,null
+P5,tit,tit,123,01010101,21,male,null
+P6,mazen,mazen,123,111111,20,male,null
+P7,hamo ,hamo,123,012,10,male,null

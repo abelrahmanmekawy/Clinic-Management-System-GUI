@@ -112,7 +112,3 @@ The sample accounts in these files are for testing only.
 - Data is stored in text files. A database such as SQLite or MySQL would be more reliable.
 - Input checks are basic (for example, the appointment time is free text).
 - Possible additions: edit or delete records, search, and a calendar view for appointments.
-
-## Author
-
-Abdelrahman Mekawy, Computer Engineering student at AASTMT.
